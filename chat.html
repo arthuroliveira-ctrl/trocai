@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trocaí - Chat interno</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <main class="container chat">
@@ -28,20 +28,11 @@
       <button class="btn" onclick="enviar()" title="Enviar"><img src="img/enviar.png" alt="Enviar"></button>
     </div>
   </main>
-  <footer class="rodape">Arthur Ribeiro, Arthur Daniel, Moises Mendes, Fernando Marques</footer>
+  <footer class="rodape">
+    <p>© 2026 Trocaí. Todos os direitos reservados.</p>
+    <p class="grupo">Arthur Ribeiro, Arthur Daniel, Moises Mendes, Fernando Marques</p>
+  </footer>
 
-  <script>
-    function enviar() {
-      var campo = document.getElementById("texto");
-      if (campo.value == "") {
-        return;
-      }
-      var nova = document.createElement("div");
-      nova.className = "msg minha";
-      nova.textContent = campo.value;
-      document.getElementById("mensagens").appendChild(nova);
-      campo.value = "";
-    }
-  </script>
+  <script src="js/script.js"></script>
 </body>
 </html>

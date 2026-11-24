@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trocaí - Anunciar item</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <main class="container anunciar">
-    <img class="anuncio-img" src="img/java.jpg" alt="Foto do item: Manual de Java">
+    <img class="anuncio-img" src="img/java.svg" alt="Manual de Java - Completo">
 
     <input type="text" placeholder="Título — Ex: Manual de Java - Completo">
     <input type="text" placeholder="Curso / disciplina relacionada — Ex: Ciência da Computação - AEDI">
@@ -29,21 +29,11 @@
     <p class="aviso">A entrega será combinada por chat e concluída na secretaria da Dom Helder.</p>
     <button class="btn publicar" onclick="publicar()">Publicar anúncio</button>
   </main>
-  <footer class="rodape">Arthur Ribeiro, Arthur Daniel, Moises Mendes, Fernando Marques</footer>
+  <footer class="rodape">
+    <p>© 2026 Trocaí. Todos os direitos reservados.</p>
+    <p class="grupo">Arthur Ribeiro, Arthur Daniel, Moises Mendes, Fernando Marques</p>
+  </footer>
 
-  <script>
-    function escolher(botao) {
-      var botoes = document.querySelectorAll(".tipos .btn");
-      for (var i = 0; i < botoes.length; i++) {
-        botoes[i].classList.remove("selecionado");
-      }
-      botao.classList.add("selecionado");
-    }
-
-    function publicar() {
-      alert("Anúncio publicado!");
-      window.location.href = "inicio.html";
-    }
-  </script>
+  <script src="js/script.js"></script>
 </body>
 </html>

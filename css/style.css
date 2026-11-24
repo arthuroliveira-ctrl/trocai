@@ -9,6 +9,18 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   background: #b3b3b3;
   color: #111;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
 }
 
 a {
@@ -17,9 +29,9 @@ a {
 }
 
 .container {
-  max-width: 600px;
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 20px 16px 30px;
+  padding: 24px 24px 40px;
 }
 
 /* Botões */
@@ -59,7 +71,6 @@ input[type="password"] {
 
 /* ===== Login ===== */
 .login {
-  min-height: 100vh;
   background: linear-gradient(90deg, #a6a6a6, #ffffff);
   text-align: center;
   padding: 30px 16px;
@@ -244,14 +255,20 @@ input[type="password"] {
 
 .card img {
   width: 100%;
-  height: 90px;
+  height: 260px;
   object-fit: cover;
   object-position: top;
   display: block;
 }
 
+.card img.capa {
+  object-fit: contain;
+  background: #0b1f36;
+}
+
 .card .info {
-  padding: 8px 12px 6px;
+  padding: 12px 16px 10px;
+  font-size: 18px;
 }
 
 .card .preco {
@@ -296,7 +313,7 @@ input[type="password"] {
 }
 
 .produto-topo img {
-  width: 120px;
+  width: 200px;
   border-radius: 10px;
 }
 
@@ -362,7 +379,7 @@ input[type="password"] {
 /* ===== Anunciar ===== */
 .anuncio-img {
   width: 100%;
-  height: 150px;
+  height: 260px;
   object-fit: cover;
   border-radius: 10px;
   display: block;
@@ -396,7 +413,7 @@ input[type="password"] {
 }
 
 .anunciar .linha input {
-  width: auto;
+  width: 50%;
   border: none;
   background: transparent;
   font-size: 14px;
@@ -552,8 +569,9 @@ input[type="password"] {
   font-family: "Open Sans", Arial, sans-serif;
   font-size: 19px;
   line-height: 1.5;
-  max-width: 1000px;
-  padding: 20px 16px 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 24px 40px;
 }
 
 .sobre h1 {
@@ -566,18 +584,105 @@ input[type="password"] {
 
 /* ===== Rodapé ===== */
 .rodape {
+  background: linear-gradient(#8a1a1e, #e02a2a);
+  color: #fff;
   text-align: center;
-  font-size: 11px;
-  color: #555;
-  padding: 10px 16px 15px;
+  padding: 18px 16px;
+  font-size: 15px;
+  font-weight: bold;
 }
 
-.login + .rodape {
-  margin-top: -40px;
+.rodape .grupo {
+  font-size: 11px;
+  font-weight: normal;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 900px) {
+  .card img,
+  .anuncio-img {
+    height: 180px;
+  }
+
+  .produto-topo img {
+    width: 140px;
+  }
 }
 
 /* ===== Celular ===== */
 @media (max-width: 600px) {
+  .container {
+    padding: 16px 16px 30px;
+  }
+
+  .topo h1 {
+    font-size: 22px;
+  }
+
+  .busca {
+    padding: 6px 14px;
+    gap: 8px;
+  }
+
+  .filtros {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .filtros .btn {
+    flex: 1;
+    min-width: 70px;
+  }
+
+  .card img,
+  .anuncio-img {
+    height: 160px;
+  }
+
+  .produto-topo {
+    justify-content: center;
+  }
+
+  .produto-topo .texto {
+    flex-basis: 100%;
+  }
+
+  .etiquetas span {
+    flex: 1;
+    width: auto;
+  }
+
+  .acoes {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .tipos {
+    gap: 8px;
+  }
+
+  .anunciar .linha input {
+    width: 100%;
+  }
+
+  .chat-topo h1 {
+    font-size: 20px;
+  }
+
+  .enviar {
+    margin-top: 60px;
+  }
+
+  .perfil-topo h1 {
+    font-size: 20px;
+  }
+
+  .sobre {
+    font-size: 16px;
+  }
+
   .tipos-aluno {
     flex-direction: column;
     align-items: center;

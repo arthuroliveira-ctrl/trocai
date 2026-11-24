@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trocaí - Login</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <main class="login">
@@ -29,16 +29,11 @@
 
     <p class="ex-aluno">Ex-aluno? Cadastre-se com CPF ou Gmail</p>
   </main>
-  <footer class="rodape">Arthur Ribeiro, Arthur Daniel, Moises Mendes, Fernando Marques</footer>
+  <footer class="rodape">
+    <p>© 2026 Trocaí. Todos os direitos reservados.</p>
+    <p class="grupo">Arthur Ribeiro, Arthur Daniel, Moises Mendes, Fernando Marques</p>
+  </footer>
 
-  <script>
-    function escolher(botao) {
-      var botoes = document.querySelectorAll(".tipos-aluno .btn");
-      for (var i = 0; i < botoes.length; i++) {
-        botoes[i].classList.remove("selecionado");
-      }
-      botao.classList.add("selecionado");
-    }
-  </script>
+  <script src="js/script.js"></script>
 </body>
 </html>

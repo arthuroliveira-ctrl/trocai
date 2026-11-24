@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trocaí - Início</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <main class="container">
@@ -42,14 +42,14 @@
 
     <div class="produtos">
       <div class="card" data-tipo="troca">
-        <img src="img/calculadora.jpg" alt="Calculadora Científica">
+        <img src="img/calculadora.svg" alt="Calculadora Científica">
         <div class="info">
           <strong class="nome">Calculadora Científica</strong>
           <p class="preco">Troca</p>
         </div>
       </div>
       <a class="card" href="produto.html" data-tipo="livro">
-        <img src="img/calculo-capa.jpg" alt="Livro Cálculo I">
+        <img class="capa" src="img/calculo-livro.svg" alt="Livro Cálculo I">
         <div class="info">
           <span class="nome">Livro Cálculo I</span>
           <p class="preco">R$ 40</p>
@@ -77,38 +77,11 @@
       </a>
     </nav>
   </main>
-  <footer class="rodape">Arthur Ribeiro, Arthur Daniel, Moises Mendes, Fernando Marques</footer>
+  <footer class="rodape">
+    <p>© 2026 Trocaí. Todos os direitos reservados.</p>
+    <p class="grupo">Arthur Ribeiro, Arthur Daniel, Moises Mendes, Fernando Marques</p>
+  </footer>
 
-  <script>
-    function filtrar(tipo, botao) {
-      var botoes = document.querySelectorAll(".filtros .btn");
-      for (var i = 0; i < botoes.length; i++) {
-        botoes[i].classList.remove("ativo");
-      }
-      botao.classList.add("ativo");
-
-      var cards = document.querySelectorAll(".card");
-      for (var j = 0; j < cards.length; j++) {
-        if (tipo == "todos" || cards[j].getAttribute("data-tipo") == tipo) {
-          cards[j].style.display = "block";
-        } else {
-          cards[j].style.display = "none";
-        }
-      }
-    }
-
-    function buscar() {
-      var texto = document.getElementById("busca").value.toLowerCase();
-      var cards = document.querySelectorAll(".card");
-      for (var i = 0; i < cards.length; i++) {
-        var nome = cards[i].querySelector(".nome").textContent.toLowerCase();
-        if (nome.indexOf(texto) >= 0) {
-          cards[i].style.display = "block";
-        } else {
-          cards[i].style.display = "none";
-        }
-      }
-    }
-  </script>
+  <script src="js/script.js"></script>
 </body>
 </html>
