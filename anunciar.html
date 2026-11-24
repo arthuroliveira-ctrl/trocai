@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trocaí - Anunciar item</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container anunciar">
+    <img class="anuncio-img" src="img/java.jpg" alt="Foto do item: Manual de Java">
+
+    <input type="text" placeholder="Título — Ex: Manual de Java - Completo">
+    <input type="text" placeholder="Curso / disciplina relacionada — Ex: Ciência da Computação - AEDI">
+
+    <div class="tipos">
+      <button class="btn selecionado" onclick="escolher(this)">Troca</button>
+      <button class="btn" onclick="escolher(this)">Venda</button>
+      <button class="btn" onclick="escolher(this)">Doação</button>
+    </div>
+
+    <p class="linha">Aceita trocar por: <input type="text" placeholder="Vale cantina, outro livro, garrafa..."></p>
+    <p class="linha">Estado de conservação:
+      <label><input type="radio" name="estado"> Novo</label> |
+      <label><input type="radio" name="estado" checked> Bom estado</label> |
+      <label><input type="radio" name="estado"> Usado</label>
+    </p>
+
+    <p class="aviso">A entrega será combinada por chat e concluída na secretaria da Dom Helder.</p>
+    <button class="btn publicar" onclick="publicar()">Publicar anúncio</button>
+  </main>
+  <footer class="rodape">Arthur Ribeiro, Arthur Daniel, Moises Mendes, Fernando Marques</footer>
+
+  <script>
+    function escolher(botao) {
+      var botoes = document.querySelectorAll(".tipos .btn");
+      for (var i = 0; i < botoes.length; i++) {
+        botoes[i].classList.remove("selecionado");
+      }
+      botao.classList.add("selecionado");
+    }
+
+    function publicar() {
+      alert("Anúncio publicado!");
+      window.location.href = "inicio.html";
+    }
+  </script>
+</body>
+</html>

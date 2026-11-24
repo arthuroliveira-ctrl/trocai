@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trocaí - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="login">
+    <img class="logo" src="img/logo-dom-helder.png" alt="Dom Helder Escola Superior">
+    <h1>TROCAÍ</h1>
+    <p class="subtitulo">o mercado dos estudantes Dom Helder</p>
+
+    <div class="tipos-aluno">
+      <button class="btn selecionado" onclick="escolher(this)">Aluno Dom Helder</button>
+      <button class="btn" onclick="escolher(this)">Já fui aluno</button>
+    </div>
+
+    <form action="inicio.html">
+      <label for="email">E-mail acadêmico</label>
+      <input type="email" id="email" required>
+
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" required>
+
+      <button type="submit" class="btn entrar">ENTRAR</button>
+    </form>
+
+    <p class="ex-aluno">Ex-aluno? Cadastre-se com CPF ou Gmail</p>
+  </main>
+  <footer class="rodape">Arthur Ribeiro, Arthur Daniel, Moises Mendes, Fernando Marques</footer>
+
+  <script>
+    function escolher(botao) {
+      var botoes = document.querySelectorAll(".tipos-aluno .btn");
+      for (var i = 0; i < botoes.length; i++) {
+        botoes[i].classList.remove("selecionado");
+      }
+      botao.classList.add("selecionado");
+    }
+  </script>
+</body>
+</html>
